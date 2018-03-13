@@ -5,6 +5,9 @@ If U want to Use This Package in your Project Then Use
 
 
 There are Two methods
+
+***
+
 `getExcelHeader($filepath,$rowno=1)`
 
 > It will return json object of header of first sheet given as file path and if you give row no of header then it will return that row
