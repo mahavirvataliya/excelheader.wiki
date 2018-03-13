@@ -1,12 +1,12 @@
-Welcome to the excelheader wiki!
+Welcome to the ### excelheader wiki!
 If U want to Use This Package in your Project Then Use
 
 `composer require mahavirvataliya/excelheader`
 
 
-There are Two methods
-
 ***
+
+There are Two methods
 
 `getExcelHeader($filepath,$rowno=1)`
 
