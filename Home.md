@@ -16,3 +16,10 @@ There are Two methods
 `getAllSheetExcelHeader($filepath,$rowno=1)`
 
 > get all headers means get header from all sheet given by row number as same to all mean return that row as json object
+
+
+### if any memory exception occours
+* please increase size in php ini
+* memory_limit
+* upload_max_filesize
+* post_max_size 
