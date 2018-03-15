@@ -20,6 +20,6 @@ There are Two methods
 
 ### if any memory exception occours
 * please increase size in php ini
-* memory_limit
-* upload_max_filesize
-* post_max_size 
+1. memory_limit
+1. upload_max_filesize
+1. post_max_size 
